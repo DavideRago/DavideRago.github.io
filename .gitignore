@@ -1,0 +1,14 @@
+# Jekyll generated output
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Ruby/Bundler local files
+.bundle/
+Gemfile.lock
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
