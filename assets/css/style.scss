@@ -58,6 +58,12 @@ a:focus {
   border-radius: 0.25rem;
 }
 
+.wrapper .site-sidebar h1 a,
+.wrapper .site-sidebar h1 a:hover,
+.wrapper .site-sidebar h1 a:focus {
+  color: #ffffff !important;
+}
+
 .site-sidebar {
   background: rgba(10, 10, 15, 0.68);
   border-radius: 1rem;
