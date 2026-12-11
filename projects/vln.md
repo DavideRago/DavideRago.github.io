@@ -25,4 +25,8 @@ title: Vision-Language Navigation
   </div>
 
   <p class="project-tags">Group project · GPT-4o-mini · YOLO11-Seg · RTAB-Map · ROS2 Nav2 · TIAGo</p>
+  <p class="project-links">
+    <a href="https://ieeexplore.ieee.org/document/11163226" target="_blank" rel="noopener noreferrer">Publication ↗</a>
+    <a href="https://github.com/mBoegh/A-Vision-Language-Framework-for-Assistive-Home-Robotics" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </p>
 </main>

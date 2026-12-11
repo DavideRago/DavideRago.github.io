@@ -24,4 +24,7 @@ title: NeuroSteadyControl
   </div>
 
   <p class="project-tags">Group project · ROS · BCI · SSVEP · SSAEP · Kinova Gen2</p>
+  <p class="project-links">
+    <a href="https://github.com/Nicher1/NeuroSteadyControl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </p>
 </main>
