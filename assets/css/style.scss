@@ -3,22 +3,51 @@
 
 @import "{{ site.theme }}";
 
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 75% 88%, #c01c28 25%, transparent 70%),
+    radial-gradient(circle at 29% 32%, #1c71d8 10%, transparent 70%),
+    linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 100%);
+  background-attachment: fixed;
+  color: #f2f2f2;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
 
 .topbar {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
   z-index: 1000;
   display: flex;
   gap: 1.5rem;
   margin-bottom: 2rem;
   padding: 1rem;
-  background: #ffffff;
-  border-bottom: 1px solid #dddddd;
+  width: 100vw;
+  box-sizing: border-box;
+  background: rgba(10, 10, 15, 0.78);
+  border: 0;
   animation: slide-down 0.6s ease-out;
+}
+
+.wrapper,
+.wrapper > section,
+.wrapper > footer {
+  background: transparent;
+}
+
+.topbar a,
+a {
+  color: #f2f2f2;
+}
+
+a:hover,
+a:focus {
+  color: #8fc7ff;
 }
 
 .site-sidebar-profile img {
@@ -27,6 +56,19 @@ html {
   height: auto;
   margin: 1.5rem 0;
   border-radius: 0.25rem;
+}
+
+.site-sidebar {
+  background: rgba(10, 10, 15, 0.68);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  border: 0;
+}
+
+.wrapper > section,
+.site-sidebar,
+header {
+  border: 0;
 }
 
 .topbar a {
@@ -42,8 +84,20 @@ html {
 
 .page-section {
   min-height: 60vh;
-  padding: 4rem 0;
+  padding: 5rem 2.5rem;
+  background: rgba(10, 10, 15, 0.68);
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   animation: fade-in 0.8s ease-out both;
+}
+
+#contact {
+  min-height: auto;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
 }
 
 .about-layout {
@@ -114,6 +168,26 @@ html {
   font-weight: bold;
 }
 
+.project-page {
+  padding: 2rem;
+  background: rgba(10, 10, 15, 0.68);
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.fun-fact,
+.project-gallery figure {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
 .project-list {
   max-width: 52rem;
   margin: 2rem 0 0;
@@ -122,11 +196,14 @@ html {
 }
 
 .project-list li {
-  border-top: 1px solid #dddddd;
+  border: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 
 .project-list li:last-child {
-  border-bottom: 1px solid #dddddd;
+  border-bottom: 0;
 }
 
 .project-list a {
@@ -175,7 +252,11 @@ html {
 
 .experience-list article {
   padding-bottom: 2rem;
-  border-bottom: 1px solid #dddddd;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 
 .experience-list article:last-child {
@@ -185,7 +266,7 @@ html {
 .project-page {
   min-height: 100vh;
   box-sizing: border-box;
-  padding: 3rem 0 6rem;
+  padding: 5rem 2.5rem 6rem;
 }
 
 .project-page h1 {
@@ -281,7 +362,11 @@ html {
 @media (prefers-color-scheme: dark) {
   html,
   body {
-    background: #121212;
+    background:
+      radial-gradient(circle at 75% 88%, #c01c28 25%, transparent 70%),
+      radial-gradient(circle at 29% 32%, #1c71d8 10%, transparent 70%),
+      linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 100%);
+    background-attachment: fixed;
     color: #e6e6e6;
   }
 
@@ -290,7 +375,7 @@ html {
   }
 
   .topbar {
-    background: #121212;
+    background: rgba(10, 10, 15, 0.78);
     border-color: #444444;
   }
 
@@ -341,6 +426,12 @@ html {
 }
 
 @media (max-width: 600px) {
+  .page-section,
+  .project-page {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
   .about-layout {
     grid-template-columns: 1fr;
     gap: 2rem;

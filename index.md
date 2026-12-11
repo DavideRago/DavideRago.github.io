@@ -61,13 +61,13 @@ layout: default
   <h2>Selected Experience</h2>
   <div class="experience-list">
     <article>
-      <p class="project-number">EUROPEAN SPACE AGENCY · ESA</p>
+      <p class="project-number">EUROPEAN SPACE AGENCY · ESA ESTEC</p>
       <h3>Robotics Engineer Intern · Apr 2026 – Aug 2026</h3>
       <p>Developed a teleoperation system for a robotic mobile manipulator as part of my MSc thesis, combining haptic feedback, real-time control, and visual cues to support intuitive operation under communication delay.</p>
       <p>The system enables one operator to control both the robotic arm and mobile base together. I validated it through a user study comparing it with a conventional control approach, measuring usability, workload, and trust. The work was presented at the Joint i-SAIRAS &amp; iSpaRo Conference 2026 in Cologne.</p>
     </article>
     <article>
-      <p class="project-number">EUROPEAN SPACE AGENCY · ESTEC</p>
+      <p class="project-number">EUROPEAN SPACE AGENCY · ESA ESTEC</p>
       <h3>Robotics Engineer Intern · Sep 2025 – Feb 2026</h3>
       <p>Worked in the Human-Robot Interaction Lab on robotic teleoperation for space applications. Designed and implemented vision-based monitoring systems, multimodal feedback for improved depth perception, and a virtual haptic simulation built from multiview point-cloud data.</p>
       <p>The work addressed latency, occlusion, and sensor limitations while strengthening my experience in robotics software development, perception, system integration, and human-in-the-loop research.</p>
