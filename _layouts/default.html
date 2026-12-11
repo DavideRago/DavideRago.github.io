@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="site-sidebar">
+        <div class="site-sidebar-profile">
+          <h1><a href="{{ '/' | relative_url }}">Davide Ragogna</a></h1>
+          <img src="{{ '/images/me inside the colombus.png' | relative_url }}" alt="Davide Ragogna inside the Columbus module at ESA ESTEC">
+          <p>Inside the Columbus module at ESA ESTEC.</p>
+          <p class="site-role">{{ site.subtitle }}</p>
+        </div>
+      </header>
+      <section>{{ content }}</section>
+    </div>
+  </body>
+</html>
