@@ -226,7 +226,7 @@ header {
 
 .project-row {
   display: grid;
-  grid-template-columns: 8rem 2rem minmax(0, 1fr) max-content;
+  grid-template-columns: 8rem minmax(0, 1fr) max-content;
   gap: 1rem;
   align-items: center;
   padding: 1.5rem 1rem;
@@ -260,7 +260,6 @@ header {
   height: 5rem;
 }
 
-.project-list span,
 .project-list em {
   color: #666666;
   font-size: 0.85rem;
@@ -484,7 +483,7 @@ header {
   }
 
   .project-row {
-    grid-template-columns: 5rem 2rem 1fr;
+    grid-template-columns: 5rem minmax(0, 1fr) max-content;
   }
 
   .project-list img {
@@ -498,6 +497,6 @@ header {
   }
 
   .project-list em {
-    grid-column: 3;
+    grid-column: auto;
   }
 }

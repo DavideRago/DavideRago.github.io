@@ -5,7 +5,6 @@ title: NeuroSteadyControl
 
 <main class="project-page">
   <a class="back-link" href="{{ '/' | relative_url }}#projects">← Back to projects</a>
-  <p class="project-number">02 · GROUP PROJECT</p>
   <h1>NeuroSteadyControl: ROS-Based BCI for Robotic Arms Using SSVEP Signals</h1>
   <p class="project-lead">A collaborative project developing a novel brain-computer interface for safe, intention-verified control of a robotic manipulator in collaborative industrial settings.</p>
 

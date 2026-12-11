@@ -32,7 +32,6 @@ layout: default
       <li>
         <a class="project-row" href="{{ '/projects/vln.html' | relative_url }}">
           <img src="{{ '/images/VLN/environment.png' | relative_url }}" alt="Preview of the assistive home robotics simulation">
-          <span>01</span>
           <strong>A Vision-Language Navigation System for Assistive Home Robotics</strong>
           <em>View project →</em>
         </a>
@@ -40,7 +39,6 @@ layout: default
       <li>
         <a class="project-row" href="{{ '/projects/neurosteadycontrol.html' | relative_url }}">
           <img src="{{ '/images/NEURO/experiment and data acq.jpeg' | relative_url }}" alt="Preview of the NeuroSteadyControl EEG setup">
-          <span>02</span>
           <strong>NeuroSteadyControl: ROS-Based BCI for Robotic Arms Using SSVEP Signals</strong>
           <em>View project →</em>
         </a>
@@ -48,7 +46,6 @@ layout: default
       <li>
         <a class="project-row" href="{{ '/projects/reinforcement-learning.html' | relative_url }}">
           <span class="project-placeholder" aria-hidden="true"></span>
-          <span>03</span>
           <strong>Reinforcement Learning for Robotics</strong>
           <em>View project →</em>
         </a>

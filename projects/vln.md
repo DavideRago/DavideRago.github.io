@@ -5,7 +5,6 @@ title: Vision-Language Navigation
 
 <main class="project-page">
   <a class="back-link" href="{{ '/' | relative_url }}#projects">← Back to projects</a>
-  <p class="project-number">01 · GROUP PROJECT</p>
   <h1>A Vision-Language Navigation System for Assistive Home Robotics</h1>
   <p class="project-lead">A collaborative project developing an assistive mobile robot system that understands natural-language commands and autonomously navigates home environments to support individuals with mobility impairments.</p>
 
