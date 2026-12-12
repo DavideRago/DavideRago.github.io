@@ -72,6 +72,14 @@ a:focus {
   border-radius: 0.25rem;
 }
 
+.site-sidebar h1 {
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+}
+
+.site-sidebar-profile > p:first-of-type {
+  font-size: 0.75rem;
+}
+
 .wrapper .site-sidebar h1 a,
 .wrapper .site-sidebar h1 a:hover,
 .wrapper .site-sidebar h1 a:focus {
@@ -79,6 +87,7 @@ a:focus {
 }
 
 .site-sidebar {
+  box-sizing: border-box;
   background: rgba(10, 10, 15, 0.68);
   border-radius: 1rem;
   padding: 1.25rem;
@@ -88,6 +97,7 @@ a:focus {
 .wrapper > section,
 .site-sidebar,
 header {
+  box-sizing: border-box;
   border: 0;
 }
 
@@ -112,6 +122,10 @@ header {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   animation: fade-in 0.8s ease-out both;
+}
+
+.page-section h2 {
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
 }
 
 #contact {
@@ -151,7 +165,7 @@ header {
 .mug-gallery figcaption {
   margin-top: 0.6rem;
   color: #666666;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
 }
 
 .site-role {
@@ -353,6 +367,7 @@ header {
 .project-gallery figcaption {
   margin-top: 0.75rem;
   color: #666666;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 
@@ -480,7 +495,21 @@ header {
   }
 }
 
+@media (min-width: 961px) {
+  .wrapper > section {
+    width: 468px;
+  }
+
+  .wrapper > section > .page-section + .page-section {
+    margin-top: 2rem;
+  }
+}
+
 @media (max-width: 600px) {
+  .site-sidebar {
+    margin-top: 4.5rem;
+  }
+
   .page-section,
   .project-page {
     padding-left: 1.25rem;
