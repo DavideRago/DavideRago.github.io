@@ -13,6 +13,21 @@ body {
   color: #f2f2f2;
 }
 
+body,
+p,
+li,
+strong,
+em,
+h1,
+h2,
+h3,
+h4,
+figcaption,
+.project-number,
+.project-tags {
+  color: #ffffff;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
@@ -40,9 +55,8 @@ html {
   background: transparent;
 }
 
-.topbar a,
 a {
-  color: #f2f2f2;
+  color: #4f8fcf;
 }
 
 a:hover,
@@ -366,6 +380,14 @@ header {
   gap: 1.25rem;
   margin-top: 1.5rem;
   font-weight: bold;
+}
+
+.project-number,
+.project-tags,
+.project-gallery figcaption,
+.about-profile figcaption,
+.project-list span {
+  color: #ffffff;
 }
 
 @keyframes slide-down {
